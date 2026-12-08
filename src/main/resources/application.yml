@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: agendafacil
+  datasource:
+    # Banco em arquivo: os dados persistem entre execuções (pasta ./data, fora do Git)
+    url: jdbc:h2:file:./data/agendafacil
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
