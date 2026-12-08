@@ -1,7 +1,5 @@
 # Desafio 3 – Teste de Desempenho
 
-Responsável: Henrique.
-
 ## Configuração dos experimentos
 
 - **Ferramenta:** k6

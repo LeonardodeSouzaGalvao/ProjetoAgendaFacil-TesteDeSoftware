@@ -1,7 +1,5 @@
 # Requisitos, regras de negócio e contrato da API
 
-Responsável: Caio. Qualquer mudança neste arquivo deve ser avisada ao grupo antes de ir para o código.
-
 ## Escopo
 
 | Código | Requisito |
@@ -103,7 +101,7 @@ public interface ServiceRepository extends JpaRepository<ServiceEntity, Long> {
 }
 
 public interface AppointmentRepository extends JpaRepository<Appointment, Long> {
-    @Query("select count(a) > 0 from Appointment a where a.startTime < :end and a.endTime > :start")
+    @Query("select case when count(a) > 0 then true else false end from Appointment a where a.startTime < :end and a.endTime > :start")
     boolean existsConflict(@Param("start") LocalDateTime start, @Param("end") LocalDateTime end);
     // save(), findAll(Sort) e findById() herdados
 }
