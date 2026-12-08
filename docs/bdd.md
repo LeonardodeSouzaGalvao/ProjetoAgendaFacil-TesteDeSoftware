@@ -51,7 +51,7 @@ Quando consulto a lista de agendamentos
 Então a resposta deve ser 200 e conter 2 agendamentos
 ```
 
-Cada cenário começa com a tabela `appointment` limpa. As datas dos cenários usam anos distantes ou datas passadas fixas para não depender do dia em que os testes forem executados.
+Um hook `@Before` limpa os agendamentos com `AppointmentRepository.deleteAll()` antes de cada cenário. As datas usam anos distantes ou datas passadas fixas para não depender do dia em que os testes forem executados.
 
 ## Como executar
 
@@ -63,9 +63,13 @@ O runner gera o relatório HTML em `target/cucumber-report.html`.
 
 ## Evidências
 
-Ainda não geradas: os endpoints da API e a tabela de agendamentos dependem da integração do M1. Após essa integração, executar `mvn test`, conferir o relatório e salvar a saída real da execução em `evidencias/bdd/`.
+- Saída real da execução: `evidencias/bdd/mvn-test.txt`.
+- Resultado do build: `evidencias/bdd/bdd-build-sucesso.png`.
+- Resumo dos cenários aprovados: `evidencias/bdd/bdd-resumo-cenarios-aprovados.png`.
+- Cenários e passos aprovados: `evidencias/bdd/bdd-cenarios-e-passos-aprovados.png`.
+- Relatório HTML do Cucumber: `target/cucumber-report.html` (gerado novamente por `mvn test`).
 
 ## Resultados
 
-Os cenários e os steps estão preparados conforme o contrato definido. A execução integrada e a captura das evidências permanecem pendentes até a implementação da API; não há resultados de execução a reportar nesta etapa.
+Execução de `mvn test`: `BUILD SUCCESS`. Os 10 testes JUnit e os 5 cenários BDD foram executados sem falhas, erros ou itens ignorados.
 
