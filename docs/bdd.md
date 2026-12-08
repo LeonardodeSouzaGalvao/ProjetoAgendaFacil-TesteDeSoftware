@@ -67,7 +67,7 @@ O runner gera o relatório HTML em `target/cucumber-report.html`.
 - Resultado do build: `evidencias/bdd/bdd-build-sucesso.png`.
 - Resumo dos cenários aprovados: `evidencias/bdd/bdd-resumo-cenarios-aprovados.png`.
 - Cenários e passos aprovados: `evidencias/bdd/bdd-cenarios-e-passos-aprovados.png`.
-- Relatório HTML do Cucumber: `target/cucumber-report.html` (gerado novamente por `mvn test`).
+- Relatório HTML do Cucumber: `evidencias/bdd/cucumber-report.html` (gerado em `target/cucumber-report.html` por `mvn test`).
 
 ## Resultados
 
