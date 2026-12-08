@@ -2,6 +2,7 @@ package br.agendafacil.bdd;
 
 import java.util.List;
 
+import br.agendafacil.repository.AppointmentRepository;
 import io.cucumber.java.Before;
 import io.cucumber.java.pt.Dado;
 import io.cucumber.java.pt.Entao;
@@ -9,7 +10,6 @@ import io.cucumber.java.pt.Quando;
 import io.restassured.response.Response;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.web.server.LocalServerPort;
-import org.springframework.jdbc.core.JdbcTemplate;
 
 import static io.restassured.RestAssured.given;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -22,13 +22,13 @@ public class AppointmentSteps {
     private int port;
 
     @Autowired
-    private JdbcTemplate jdbcTemplate;
+    private AppointmentRepository appointmentRepository;
 
     private Response response;
 
     @Before
     public void limparAgendamentos() {
-        jdbcTemplate.update("DELETE FROM appointment");
+        appointmentRepository.deleteAll();
     }
 
     @Dado("que o serviço {int} está cadastrado")
