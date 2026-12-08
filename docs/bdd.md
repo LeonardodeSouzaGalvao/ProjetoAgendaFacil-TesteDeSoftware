@@ -4,41 +4,68 @@ Responsável: Gabriel.
 
 ## Ferramentas
 
-Cucumber-JVM + JUnit 5 + RestAssured. Features em português (`# language: pt`) em `src/test/resources/features/`; steps em `src/test/java/br/agendafacil/bdd/`.
+Cucumber-JVM + JUnit 5 + RestAssured. As features em português (`# language: pt`) ficam em `src/test/resources/features/`, e o runner, a configuração Spring e os steps ficam em `src/test/java/br/agendafacil/bdd/`.
 
-## Cenários implementados
+## Cenários definidos
 
-| # | Cenário | Tipo (sucesso / falha / regra de negócio) | Requisito / regra |
-| --- | --- | --- | --- |
-| 1 | | Sucesso | |
-| 2 | | Falha | |
-| 3 | | Regra de negócio | |
-
-### Cenário 1 – <!-- nome -->
+### Sucesso — agendar serviço disponível (RF02, RN07)
 
 ```gherkin
-Dado ...
-Quando ...
-Então ...
+Dado que o serviço 1 está cadastrado
+Quando solicito o agendamento do serviço 1 em "2030-01-10T09:00:00"
+Então a resposta deve ser 201 e o status do agendamento deve ser "CONFIRMADO"
 ```
 
-### Cenário 2 – <!-- nome -->
+### Falha — serviço inexistente (RF02, RN02)
 
 ```gherkin
+Dado que o serviço 99 não está cadastrado
+Quando solicito o agendamento do serviço 99 em "2030-01-10T09:00:00"
+Então a resposta deve ser 404 com o erro "SERVICO_NAO_ENCONTRADO"
 ```
 
-### Cenário 3 – <!-- nome -->
+### Regra de negócio — sobreposição de horários (RF02, RN04)
+
+O serviço 3 dura 60 minutos; portanto, um novo agendamento do serviço 1 às 10h30 deve ser recusado.
 
 ```gherkin
+Dado que o serviço 3 está cadastrado
+E que existe um agendamento do serviço 3 em "2030-01-10T10:00:00"
+Quando solicito o agendamento do serviço 1 em "2030-01-10T10:30:00"
+Então a resposta deve ser 409 com o erro "HORARIO_INDISPONIVEL"
 ```
+
+### Regra de negócio — data passada (RF02, RN03)
+
+```gherkin
+Dado que o serviço 1 está cadastrado
+Quando solicito o agendamento do serviço 1 em "2000-01-01T10:00:00"
+Então a resposta deve ser 400 com o erro "DATA_PASSADA"
+```
+
+### Sucesso — consultar agendamentos (RF03)
+
+```gherkin
+Dado que existem dois agendamentos cadastrados
+Quando consulto a lista de agendamentos
+Então a resposta deve ser 200 e conter 2 agendamentos
+```
+
+Cada cenário começa com a tabela `appointment` limpa. As datas dos cenários usam anos distantes ou datas passadas fixas para não depender do dia em que os testes forem executados.
 
 ## Como executar
 
-```bash
-# TODO
+```powershell
+mvn test
 ```
+
+O runner gera o relatório HTML em `target/cucumber-report.html`.
 
 ## Evidências
 
+Ainda não geradas: os endpoints da API e a tabela de agendamentos dependem da integração do M1. Após essa integração, executar `mvn test`, conferir o relatório e salvar a saída real da execução em `evidencias/bdd/`.
+
 ## Resultados
+
+Os cenários e os steps estão preparados conforme o contrato definido. A execução integrada e a captura das evidências permanecem pendentes até a implementação da API; não há resultados de execução a reportar nesta etapa.
 
