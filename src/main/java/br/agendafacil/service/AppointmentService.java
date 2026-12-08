@@ -10,11 +10,14 @@ import br.agendafacil.model.AppointmentStatus;
 import br.agendafacil.model.ServiceEntity;
 import br.agendafacil.repository.AppointmentRepository;
 import br.agendafacil.repository.ServiceRepository;
+import br.agendafacil.exception.AppointmentNotFoundException;
 import lombok.RequiredArgsConstructor;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDateTime;
+import java.util.List;
 
 @Service
 @RequiredArgsConstructor
@@ -53,4 +56,19 @@ public class AppointmentService {
         return AppointmentResponse.from(appointmentRepository.save(appointment));
     }
 
+    /** RF03 - lista todos os agendamentos, ordenados por startTime. */
+    @Transactional(readOnly = true)
+    public List<AppointmentResponse> findAll() {
+        return appointmentRepository.findAll(Sort.by("startTime").and(Sort.by("id"))).stream()
+                .map(AppointmentResponse::from)
+                .toList();
+    }
+
+    /** RF03 - consulta um agendamento pelo id. */
+    @Transactional(readOnly = true)
+    public AppointmentResponse findById(Long id) {
+        return appointmentRepository.findById(id)
+                .map(AppointmentResponse::from)
+                .orElseThrow(() -> new AppointmentNotFoundException(id));
+    }
 }
