@@ -1,7 +1,5 @@
 # Requisitos, regras de negócio e contrato da API
 
-Responsável: Caio. Qualquer mudança neste arquivo deve ser avisada ao grupo antes de ir para o código.
-
 ## Escopo
 
 | Código | Requisito |

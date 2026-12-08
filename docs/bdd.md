@@ -1,7 +1,5 @@
 # Desafio 1 – BDD
 
-Responsável: Gabriel.
-
 ## Ferramentas
 
 Cucumber-JVM + JUnit 5 + RestAssured. As features em português (`# language: pt`) ficam em `src/test/resources/features/`, e o runner, a configuração Spring e os steps ficam em `src/test/java/br/agendafacil/bdd/`.

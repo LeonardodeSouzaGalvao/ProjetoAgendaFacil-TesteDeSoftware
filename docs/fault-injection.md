@@ -1,7 +1,5 @@
 # Desafio 2 – Fault Injection
 
-Responsável: Pedro Henrique.
-
 ## Ferramentas
 
 Mockito (`@MockitoBean`) com Spring Boot Test e RestAssured. A consistência do banco é verificada com `JdbcTemplate`, que lê o banco sem passar pelo mock. Testes em `src/test/java/br/agendafacil/fault/`.
