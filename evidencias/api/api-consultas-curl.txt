@@ -1,0 +1,13 @@
+# GET /services
+[{"id":1,"name":"Corte de cabelo","description":"Corte masculino ou feminino","price":40.00,"durationMinutes":30},{"id":2,"name":"Barba","description":"Barba com toalha quente","price":30.00,"durationMinutes":30},{"id":3,"name":"Corte + barba","description":"Pacote completo","price":65.00,"durationMinutes":60}]
+# POST /appointments
+{"id":1,"clientName":"Ana Souza","clientContact":"31999999999","serviceId":1,"serviceName":"Corte de cabelo","startTime":"2030-12-20T14:00:00","endTime":"2030-12-20T14:30:00","status":"CONFIRMADO"}
+# GET /appointments
+[{"id":1,"clientName":"Ana Souza","clientContact":"31999999999","serviceId":1,"serviceName":"Corte de cabelo","startTime":"2030-12-20T14:00:00","endTime":"2030-12-20T14:30:00","status":"CONFIRMADO"}]
+# GET /appointments/1
+{"id":1,"clientName":"Ana Souza","clientContact":"31999999999","serviceId":1,"serviceName":"Corte de cabelo","startTime":"2030-12-20T14:00:00","endTime":"2030-12-20T14:30:00","status":"CONFIRMADO"}
+# GET /appointments/999
+{"error":"AGENDAMENTO_NAO_ENCONTRADO","message":"Agendamento com id 999 não encontrado.","timestamp":"2026-12-08T16:07:28"} [HTTP 404]
+# GET /swagger-ui.html
+[HTTP 200]
+{"openapi":"3.1.0","info":{"title":"AgendaFácil API","description":"API REST simplificada de agendamento de serviços, desenvolvida para o Trabalho Final de Teste de Software (BDD, Fault Injection e Desempenho).\n\nEscopo: RF01 (consultar serviços), RF02 (realizar agendamento) e RF03 (consultar ag
