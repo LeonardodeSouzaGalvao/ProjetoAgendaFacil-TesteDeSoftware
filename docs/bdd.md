@@ -69,5 +69,5 @@ O runner gera o relatório HTML em `target/cucumber-report.html`.
 
 ## Resultados
 
-Execução de `mvn test`: `BUILD SUCCESS`. Os 10 testes JUnit e os 5 cenários BDD foram executados sem falhas, erros ou itens ignorados.
+Execução de `mvn test`: `BUILD SUCCESS`. Os 5 cenários BDD foram executados sem falhas, erros ou itens ignorados.
 

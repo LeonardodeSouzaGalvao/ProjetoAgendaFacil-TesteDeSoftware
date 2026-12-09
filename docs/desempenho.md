@@ -9,7 +9,7 @@
 - **Carga:** cada usuário virtual repete `GET /appointments` sem pausa entre as requisições, durante 1 minuto. Cada iteração confere se o status é 200 e se a lista tem os 50 agendamentos
 - **Ambiente:** GitHub Codespace com 2 vCPU (AMD EPYC), 7,8 GB de RAM, Linux 6.8, OpenJDK 25, API rodando pelo jar (`java -jar target/agendafacil-1.0.0.jar`), H2 em arquivo. O k6 rodou na mesma máquina que a API
 - **Condições equivalentes:** antes de cada experimento a pasta `data/` foi apagada e a API reiniciada, com 5 s de espera depois de subir. Mesma máquina, sem outros programas rodando. O script [`perf/scripts/rodar-experimento.sh`](../perf/scripts/rodar-experimento.sh) faz esses passos sempre na mesma ordem
-- **Data da execução:** 09/12/2026, depois do marco M2
+- **Data da execução:** 08/12/2026, às 21h28 (horário de Brasília), depois do marco M2
 
 | Experimento | Usuários virtuais | Duração |
 | --- | --- | --- |
