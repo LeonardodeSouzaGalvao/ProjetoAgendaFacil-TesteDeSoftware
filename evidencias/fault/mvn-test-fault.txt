@@ -1,0 +1,253 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< br.agendafacil:agendafacil >---------------------
+[INFO] Building AgendaFacil 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ agendafacil ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ agendafacil ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ agendafacil ---
+[INFO] Copying 3 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ agendafacil ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 8 source files with javac [debug parameters release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ agendafacil ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running br.agendafacil.AgendaFacilApplicationTests
+21:32:28.677 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [br.agendafacil.AgendaFacilApplicationTests]: AgendaFacilApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:32:28.874 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration br.agendafacil.AgendaFacilApplication for test class br.agendafacil.AgendaFacilApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.0)
+
+2026-12-08T21:32:29.701-03:00  INFO 1500 --- [agendafacil] [           main] b.a.AgendaFacilApplicationTests          : Starting AgendaFacilApplicationTests using Java 21.0.13.1 with PID 1500 (started by sandbox in /downloads/ProjetoAgendaFacil-TesteDeSoftware)
+2026-12-08T21:32:29.708-03:00  INFO 1500 --- [agendafacil] [           main] b.a.AgendaFacilApplicationTests          : The following 1 profile is active: "test"
+2026-12-08T21:32:31.660-03:00  INFO 1500 --- [agendafacil] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-08T21:32:31.748-03:00  INFO 1500 --- [agendafacil] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 72 ms. Found 2 JPA repository interfaces.
+2026-12-08T21:32:32.669-03:00  INFO 1500 --- [agendafacil] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-08T21:32:32.757-03:00  INFO 1500 --- [agendafacil] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-12-08T21:32:32.797-03:00  INFO 1500 --- [agendafacil] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-08T21:32:33.233-03:00  INFO 1500 --- [agendafacil] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-08T21:32:33.290-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T21:32:33.559-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:agendafacil-test user=SA
+2026-12-08T21:32:33.563-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T21:32:33.698-03:00  INFO 1500 --- [agendafacil] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-08T21:32:35.488-03:00  INFO 1500 --- [agendafacil] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-08T21:32:35.582-03:00  INFO 1500 --- [agendafacil] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T21:32:36.095-03:00  INFO 1500 --- [agendafacil] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-08T21:32:39.211-03:00  INFO 1500 --- [agendafacil] [           main] b.a.AgendaFacilApplicationTests          : Started AgendaFacilApplicationTests in 10.104 seconds (process running for 12.201)
+2026-12-08T21:32:39.484-03:00  INFO 1500 --- [agendafacil] [           main] br.agendafacil.config.DataSeeder         : Seed de servi?os carregado: 3 servi?os
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/sandbox/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.5/byte-buddy-agent-1.17.5.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.66 s -- in br.agendafacil.AgendaFacilApplicationTests
+[INFO] Running br.agendafacil.api.ConsultasApiTest
+2026-12-08T21:32:40.093-03:00  INFO 1500 --- [agendafacil] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.agendafacil.api.ConsultasApiTest]: ConsultasApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T21:32:40.137-03:00  INFO 1500 --- [agendafacil] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.agendafacil.AgendaFacilApplication for test class br.agendafacil.api.ConsultasApiTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.0)
+
+2026-12-08T21:32:40.273-03:00  INFO 1500 --- [agendafacil] [           main] br.agendafacil.api.ConsultasApiTest      : Starting ConsultasApiTest using Java 21.0.13.1 with PID 1500 (started by sandbox in /downloads/ProjetoAgendaFacil-TesteDeSoftware)
+2026-12-08T21:32:40.273-03:00  INFO 1500 --- [agendafacil] [           main] br.agendafacil.api.ConsultasApiTest      : The following 1 profile is active: "test"
+2026-12-08T21:32:40.724-03:00  INFO 1500 --- [agendafacil] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-08T21:32:40.747-03:00  INFO 1500 --- [agendafacil] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 2 JPA repository interfaces.
+2026-12-08T21:32:41.123-03:00  INFO 1500 --- [agendafacil] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-08T21:32:41.149-03:00  INFO 1500 --- [agendafacil] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T21:32:41.151-03:00  INFO 1500 --- [agendafacil] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-12-08T21:32:41.337-03:00  INFO 1500 --- [agendafacil] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T21:32:41.339-03:00  INFO 1500 --- [agendafacil] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1063 ms
+2026-12-08T21:32:41.490-03:00  INFO 1500 --- [agendafacil] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-08T21:32:41.496-03:00  INFO 1500 --- [agendafacil] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-08T21:32:41.513-03:00  INFO 1500 --- [agendafacil] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-08T21:32:41.515-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-08T21:32:41.521-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:agendafacil-test user=SA
+2026-12-08T21:32:41.522-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-08T21:32:41.524-03:00  INFO 1500 --- [agendafacil] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-08T21:32:41.597-03:00  INFO 1500 --- [agendafacil] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-08T21:32:41.612-03:00  INFO 1500 --- [agendafacil] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T21:32:42.468-03:00  INFO 1500 --- [agendafacil] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 40209 (http) with context path '/'
+2026-12-08T21:32:42.479-03:00  INFO 1500 --- [agendafacil] [           main] br.agendafacil.api.ConsultasApiTest      : Started ConsultasApiTest in 2.325 seconds (process running for 15.468)
+2026-12-08T21:32:42.498-03:00  INFO 1500 --- [agendafacil] [           main] br.agendafacil.config.DataSeeder         : Seed de servi?os carregado: 3 servi?os
+2026-12-08T21:32:44.303-03:00  INFO 1500 --- [agendafacil] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T21:32:44.304-03:00  INFO 1500 --- [agendafacil] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T21:32:44.305-03:00  INFO 1500 --- [agendafacil] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.404 s -- in br.agendafacil.api.ConsultasApiTest
+[INFO] Running br.agendafacil.fault.CatalogServiceFaultTest
+2026-12-08T21:32:47.527-03:00  INFO 1500 --- [agendafacil] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.agendafacil.fault.CatalogServiceFaultTest]: CatalogServiceFaultTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T21:32:47.575-03:00  INFO 1500 --- [agendafacil] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.agendafacil.AgendaFacilApplication for test class br.agendafacil.fault.CatalogServiceFaultTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.0)
+
+2026-12-08T21:32:47.645-03:00  INFO 1500 --- [agendafacil] [           main] b.a.fault.CatalogServiceFaultTest        : Starting CatalogServiceFaultTest using Java 21.0.13.1 with PID 1500 (started by sandbox in /downloads/ProjetoAgendaFacil-TesteDeSoftware)
+2026-12-08T21:32:47.651-03:00  INFO 1500 --- [agendafacil] [           main] b.a.fault.CatalogServiceFaultTest        : The following 1 profile is active: "test"
+2026-12-08T21:32:47.961-03:00  INFO 1500 --- [agendafacil] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-08T21:32:48.001-03:00  INFO 1500 --- [agendafacil] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 35 ms. Found 2 JPA repository interfaces.
+2026-12-08T21:32:49.060-03:00  INFO 1500 --- [agendafacil] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-08T21:32:49.065-03:00  INFO 1500 --- [agendafacil] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T21:32:49.067-03:00  INFO 1500 --- [agendafacil] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-12-08T21:32:49.143-03:00  INFO 1500 --- [agendafacil] [           main] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
+2026-12-08T21:32:49.145-03:00  INFO 1500 --- [agendafacil] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1493 ms
+2026-12-08T21:32:49.354-03:00  INFO 1500 --- [agendafacil] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-08T21:32:49.364-03:00  INFO 1500 --- [agendafacil] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-08T21:32:49.397-03:00  INFO 1500 --- [agendafacil] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-08T21:32:49.403-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-08T21:32:49.407-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:agendafacil-test user=SA
+2026-12-08T21:32:49.407-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-08T21:32:49.412-03:00  INFO 1500 --- [agendafacil] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-08T21:32:49.560-03:00  INFO 1500 --- [agendafacil] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-08T21:32:49.584-03:00  INFO 1500 --- [agendafacil] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T21:32:50.431-03:00  INFO 1500 --- [agendafacil] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 45027 (http) with context path '/'
+2026-12-08T21:32:50.448-03:00  INFO 1500 --- [agendafacil] [           main] b.a.fault.CatalogServiceFaultTest        : Started CatalogServiceFaultTest in 2.856 seconds (process running for 23.438)
+2026-12-08T21:32:50.497-03:00  INFO 1500 --- [agendafacil] [           main] br.agendafacil.config.DataSeeder         : Seed de servi?os carregado: 0 servi?os
+2026-12-08T21:32:50.586-03:00  INFO 1500 --- [agendafacil] [o-auto-2-exec-1] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T21:32:50.586-03:00  INFO 1500 --- [agendafacil] [o-auto-2-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T21:32:50.591-03:00  INFO 1500 --- [agendafacil] [o-auto-2-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-08T21:32:50.615-03:00 ERROR 1500 --- [agendafacil] [o-auto-2-exec-1] b.a.exception.GlobalExceptionHandler     : Falha de acesso ao banco de dados: banco indispon?vel
+FI-3: GET /services com atraso de 3 s no banco respondeu em 3059 ms
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.379 s -- in br.agendafacil.fault.CatalogServiceFaultTest
+[INFO] Running br.agendafacil.fault.AppointmentSaveFaultTest
+2026-12-08T21:32:53.924-03:00  INFO 1500 --- [agendafacil] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.agendafacil.fault.AppointmentSaveFaultTest]: AppointmentSaveFaultTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T21:32:53.937-03:00  INFO 1500 --- [agendafacil] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.agendafacil.AgendaFacilApplication for test class br.agendafacil.fault.AppointmentSaveFaultTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.0)
+
+2026-12-08T21:32:54.046-03:00  INFO 1500 --- [agendafacil] [           main] b.a.fault.AppointmentSaveFaultTest       : Starting AppointmentSaveFaultTest using Java 21.0.13.1 with PID 1500 (started by sandbox in /downloads/ProjetoAgendaFacil-TesteDeSoftware)
+2026-12-08T21:32:54.047-03:00  INFO 1500 --- [agendafacil] [           main] b.a.fault.AppointmentSaveFaultTest       : The following 1 profile is active: "test"
+2026-12-08T21:32:54.521-03:00  INFO 1500 --- [agendafacil] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-08T21:32:54.548-03:00  INFO 1500 --- [agendafacil] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 26 ms. Found 2 JPA repository interfaces.
+2026-12-08T21:32:54.889-03:00  INFO 1500 --- [agendafacil] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-08T21:32:54.891-03:00  INFO 1500 --- [agendafacil] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T21:32:54.893-03:00  INFO 1500 --- [agendafacil] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-12-08T21:32:54.932-03:00  INFO 1500 --- [agendafacil] [           main] o.a.c.c.C.[Tomcat-2].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
+2026-12-08T21:32:54.932-03:00  INFO 1500 --- [agendafacil] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 881 ms
+2026-12-08T21:32:54.998-03:00  INFO 1500 --- [agendafacil] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-08T21:32:55.000-03:00  INFO 1500 --- [agendafacil] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-08T21:32:55.016-03:00  INFO 1500 --- [agendafacil] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-08T21:32:55.017-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-08T21:32:55.022-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection conn30: url=jdbc:h2:mem:agendafacil-test user=SA
+2026-12-08T21:32:55.023-03:00  INFO 1500 --- [agendafacil] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-08T21:32:55.026-03:00  INFO 1500 --- [agendafacil] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-08T21:32:55.111-03:00  INFO 1500 --- [agendafacil] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-08T21:32:55.124-03:00  INFO 1500 --- [agendafacil] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T21:32:55.468-03:00  INFO 1500 --- [agendafacil] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 39427 (http) with context path '/'
+2026-12-08T21:32:55.474-03:00  INFO 1500 --- [agendafacil] [           main] b.a.fault.AppointmentSaveFaultTest       : Started AppointmentSaveFaultTest in 1.516 seconds (process running for 28.464)
+2026-12-08T21:32:55.497-03:00  INFO 1500 --- [agendafacil] [           main] br.agendafacil.config.DataSeeder         : Seed de servi?os carregado: 3 servi?os
+2026-12-08T21:32:55.562-03:00  INFO 1500 --- [agendafacil] [o-auto-3-exec-1] o.a.c.c.C.[Tomcat-2].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T21:32:55.562-03:00  INFO 1500 --- [agendafacil] [o-auto-3-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T21:32:55.564-03:00  INFO 1500 --- [agendafacil] [o-auto-3-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-08T21:32:55.608-03:00 ERROR 1500 --- [agendafacil] [o-auto-3-exec-1] b.a.exception.GlobalExceptionHandler     : Falha de acesso ao banco de dados: banco indispon?vel
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.818 s -- in br.agendafacil.fault.AppointmentSaveFaultTest
+[INFO] Running br.agendafacil.fault.AppointmentConflictFaultTest
+2026-12-08T21:32:55.741-03:00  INFO 1500 --- [agendafacil] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.agendafacil.fault.AppointmentConflictFaultTest]: AppointmentConflictFaultTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T21:32:55.753-03:00  INFO 1500 --- [agendafacil] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.agendafacil.AgendaFacilApplication for test class br.agendafacil.fault.AppointmentConflictFaultTest
+2026-12-08T21:32:55.843-03:00 ERROR 1500 --- [agendafacil] [o-auto-3-exec-2] b.a.exception.GlobalExceptionHandler     : Falha de acesso ao banco de dados: banco indispon?vel
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.228 s -- in br.agendafacil.fault.AppointmentConflictFaultTest
+[INFO] Running br.agendafacil.bdd.RunCucumberTest
+
+Cen?rio: Agendar um servi?o dispon?vel                                          # features/agendamento.feature:8
+  Dado que o servi?o 1 est? cadastrado                                          # br.agendafacil.bdd.AppointmentSteps.servicoEstaCadastrado(int)
+  Quando solicito o agendamento do servi?o 1 em "2030-01-10T09:00:00"           # br.agendafacil.bdd.AppointmentSteps.solicitoOAgendamento(int,java.lang.String)
+  Ent?o a resposta deve ser 201 e o status do agendamento deve ser "CONFIRMADO" # br.agendafacil.bdd.AppointmentSteps.respostaComStatusDoAgendamento(int,java.lang.String)
+
+Cen?rio: Recusar um servi?o inexistente                                # features/agendamento.feature:13
+  Dado que o servi?o 99 n?o est? cadastrado                            # br.agendafacil.bdd.AppointmentSteps.servicoNaoEstaCadastrado(int)
+  Quando solicito o agendamento do servi?o 99 em "2030-01-10T09:00:00" # br.agendafacil.bdd.AppointmentSteps.solicitoOAgendamento(int,java.lang.String)
+  Ent?o a resposta deve ser 404 com o erro "SERVICO_NAO_ENCONTRADO"    # br.agendafacil.bdd.AppointmentSteps.respostaComErro(int,java.lang.String)
+
+Cen?rio: Recusar hor?rio que sobrep?e a dura??o de outro servi?o      # features/agendamento.feature:18
+  Dado que o servi?o 3 est? cadastrado                                # br.agendafacil.bdd.AppointmentSteps.servicoEstaCadastrado(int)
+  E que existe um agendamento do servi?o 3 em "2030-01-10T10:00:00"   # br.agendafacil.bdd.AppointmentSteps.existeUmAgendamento(int,java.lang.String)
+  Quando solicito o agendamento do servi?o 1 em "2030-01-10T10:30:00" # br.agendafacil.bdd.AppointmentSteps.solicitoOAgendamento(int,java.lang.String)
+  Ent?o a resposta deve ser 409 com o erro "HORARIO_INDISPONIVEL"     # br.agendafacil.bdd.AppointmentSteps.respostaComErro(int,java.lang.String)
+
+Cen?rio: Recusar agendamento em data passada                          # features/agendamento.feature:24
+  Dado que o servi?o 1 est? cadastrado                                # br.agendafacil.bdd.AppointmentSteps.servicoEstaCadastrado(int)
+  Quando solicito o agendamento do servi?o 1 em "2000-01-01T10:00:00" # br.agendafacil.bdd.AppointmentSteps.solicitoOAgendamento(int,java.lang.String)
+  Ent?o a resposta deve ser 400 com o erro "DATA_PASSADA"             # br.agendafacil.bdd.AppointmentSteps.respostaComErro(int,java.lang.String)
+
+Cen?rio: Listar dois agendamentos cadastrados           # features/agendamento.feature:29
+  Dado que existem dois agendamentos cadastrados        # br.agendafacil.bdd.AppointmentSteps.existemDoisAgendamentosCadastrados()
+  Quando consulto a lista de agendamentos               # br.agendafacil.bdd.AppointmentSteps.consultoAListaDeAgendamentos()
+  Ent?o a resposta deve ser 200 e conter 2 agendamentos # br.agendafacil.bdd.AppointmentSteps.respostaComQuantidadeDeAgendamentos(int,int)
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.761 s -- in br.agendafacil.bdd.RunCucumberTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  37.619 s
+[INFO] Finished at: 2026-12-08T21:32:58-03:00
+[INFO] ------------------------------------------------------------------------
