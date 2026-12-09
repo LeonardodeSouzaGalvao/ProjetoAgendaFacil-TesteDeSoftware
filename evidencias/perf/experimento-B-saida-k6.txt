@@ -1,0 +1,44 @@
+# Experimento B – 30 VUs, 1 min – 2026-12-09 00:29:31 +0000
+# Máquina: 2 vCPU, 7.8Gi RAM, Linux 6.8.0-1070-azure
+# Java: openjdk version "25.0.5.0.2" 2026-10-22 LTS
+# k6: k6 v2.4.0 (commit/dd9395906d, go1.26.11, linux/amd64)
+
+time="2026-12-09T00:29:32Z" level=info msg="setup: 50 agendamentos criados" source=console
+
+
+  █ THRESHOLDS 
+
+    http_req_duration
+    ✓ 'p(95)<500' p(95)=56.04ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 142812  2356.159656/s
+    checks_succeeded...: 100.00% 142812 out of 142812
+    checks_failed......: 0.00%   0 out of 142812
+
+    ✓ status 200
+    ✓ lista com os 50 agendamentos
+
+    HTTP
+    http_req_duration..............: avg=23.65ms min=429.04µs med=19.18ms max=446.43ms p(90)=44.42ms p(95)=56.04ms
+      { expected_response:true }...: avg=23.65ms min=429.04µs med=19.18ms max=446.43ms p(90)=44.42ms p(95)=56.04ms
+    http_req_failed................: 0.00%  0 out of 71457
+    http_reqs......................: 71457  1178.921243/s
+
+    EXECUTION
+    iteration_duration.............: avg=25.16ms min=768.51µs med=20.42ms max=446.96ms p(90)=47.05ms p(95)=59.34ms
+    iterations.....................: 71406  1178.079828/s
+    vus............................: 30     min=30         max=30
+    vus_max........................: 30     min=30         max=30
+
+    NETWORK
+    data_received..................: 740 MB 12 MB/s
+    data_sent......................: 5.9 MB 97 kB/s
+
+
+
